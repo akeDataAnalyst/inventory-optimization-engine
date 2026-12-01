@@ -36,7 +36,7 @@ df = load_data()
 
 # 3. THE DASHBOARD
 if df is not None:
-    st.title("📦 Inventory Intelligence")
+    st.title("Inventory Intelligence")
     st.markdown("### Integrated Inventory Intelligence & Procurement Strategy")
 
     # Sidebar Filters
