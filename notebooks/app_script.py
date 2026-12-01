@@ -4,7 +4,7 @@ import plotly.express as px
 import os
 
 # 1. UI SETUP
-st.set_page_config(page_title="Inventory Intelligence", layout="wide", page_icon="📦")
+st.set_page_config(page_title="Inventory Intelligence", layout="wide", page_icon="")
 
 # Custom CSS for a professional logistics look
 st.markdown("""
